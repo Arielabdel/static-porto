@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} /*menetapkan nilai default universal
+  untuk mempermudah pengaturan tampilan di browser*/
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background:
+    linear-gradient(135deg, #181c24 0%, #232a34 100%);
+  color: #fff;
+  min-height: 100vh;
+  line-height: 1.7;
+  background-repeat: repeat;
+} /*bagian background*/
+
+/*Header*/
+header {
+  background: linear-gradient(90deg, #232a34 0%, #2c3440 100%);
+  color: #fff;
+  padding: 2rem 0 1rem 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  border-radius: 0 0 18px 18px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+} /*mengubah bagian h1 pada header*/
+
+/*Navigation*/
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+} /*bar navigasi*/
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+} /*menentukan kondisi default tombol navigasi*/
+
+nav a.active,
+nav a:hover {
+  background: #fff;
+  color: #181c24;
+} /*menambahkan mode hover agar ketika kursor diarahkan ke tombol,
+    tombol dan teks di dalamnya berubah warna*/
+
+/*Main container*/
+main {
+  max-width: 700px;
+  margin: 2.5rem auto 0 auto;
+  background: transparent;
+  border-radius: 14px;
+  box-shadow: none;
+  padding: 2.5rem 2rem;
+} /*bagian konten utama,
+    megatur tampilan 'box' yang menampung semua konten utama*/
+
+section {
+  margin-bottom: 2rem;
+} /*mengatur kondisi awal/default untuk semua section yang akan dibuat*/
+
+/*Intro Profile*/
+#intro {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.profile {
+  display: block;
+  margin: 0 auto 1.2rem auto;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #4f8cff;
+  box-shadow: 0 2px 12px rgba(79,140,255,0.10);
+} /*mengatur tampilan profil*/
+
+.highlight {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #fff;
+  margin-top: 0.5rem;
+  background: rgba(44, 52, 64, 0.7);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(44,52,64,0.10);
+} /*mengatur tampilan teks intro di bawah profil*/
+
+/*Section Titles*/
+h2 {
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+} /*mengatur kondisi default title tiap section*/
+
+/*Glassmorph Card*/
+.card {
+  background: rgba(255,255,255,0.10);
+  border-radius: 18px;
+  padding: 1.5rem 1.5rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid rgba(255,255,255,0.18);
+  transition: box-shadow 0.2s, transform 0.2s;
+} /*mengatur tampilan card menjadi efek glassmorph*/
+
+.card:not(.static-card):hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 32px 0 rgba(79,140,255,0.18);
+} /*agar efek hover yang diterapkan hanya berpengaruh pada konten yang ada dalam card,
+  dan bukan card itu sendiri*/
+
+  /*Skills List*/
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.2rem;
+  list-style: none;
+  margin: 0.5rem 0 1.5rem 0;
+  padding: 0;
+} /*mengatur tampilan box yang menampung daftar skills*/
+
+.skills-list li {
+  background: rgba(44, 52, 64, 0.7);
+  color: #ffffff;
+  padding: 0.5rem 1.1rem;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 1rem;
+  box-shadow: 0 1px 4px rgba(79,140,255,0.07);
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+} /*mengatur tampilan dan efek pointer setiap item/skill yang tertera dalam card skills-list*/
+
+.skills-list li:hover {
+  background: #ffffff;
+  color: #232a34;
+  border: 2px solid #4f8cff;
+} /*menambahkan dan mengatur efek hover pada konten dalam skills-list*/
+
+/*Contact Info*/
+.contact-info p {
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+} /*mengatur jarak antar paragraf dalam card contact-info*/
+
+.contact-info a {
+  color: #4f8cff;
+  text-decoration: none;
+  transition: text-decoration 0.2s;
+} /*mengatur tampilan link dalam card contact-info*/
+
+.contact-info a:hover {
+  text-decoration: underline;
+} /*menambahkan efek hover pada link yang tertera*/
+
+/*Footer*/
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  background: rgba(44, 52, 64, 0.7);
+  color: #aaa;
+  font-size: 1rem;
+  margin-top: 2rem;
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.03);
+} /*mengatur tampilan footer*/
+
+/*Responsive Design*/
+@media (max-width: 800px) {
+  main {
+    max-width: 95vw;
+    padding: 1.2rem 0.5rem;
+  }
+  header h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.15rem;
+  }
+  .profile {
+    width: 90px;
+    height: 90px;
+  }
+} /*menyesuaikan tampilan pada layar dengan lebar maksimal 800px,
+  membuat tampilan website jadi lebih interaktif untuk berbagai devices*/
+
+@media (max-width: 500px) {
+  nav ul {
+    gap: 0.5rem;
+  }
+  main {
+    padding: 0.7rem 0.2rem;
+  }
+  .card {
+    padding: 0.8rem 0.7rem;
+  }
+} /*menyesuaikan tampilan pada layar dengan lebar maksimal 500px,
+  sama juga, membuat tampilan website jadi lebih interaktif untuk berbagai devices*/
+
+html {
+  scroll-behavior: smooth;
+} /*menambahkan efek smooth scroll ketika mengklik link navigasi
+   yang mengarah ke bagian tertentu di halaman yang sama*/
